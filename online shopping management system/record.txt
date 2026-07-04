@@ -1,0 +1,145 @@
+						Water heater
+ Customer Name : Saif
+ Phone number  : 0313-5547972
+ Unit Price    : 18000
+ Quantity      : 5
+ Total Price   : 90000
+ Payment       : 100000
+ Return        : 10000
+
+						Microwave Oven
+ Customer Name : Ali
+ Phone number  : 0324-5687324
+ Unit Price    : 15000
+ Quantity      : 10
+ Total Price   : 150000
+ Payment       : 200000
+ Return        : 50000
+
+						Refrigerators
+ Customer Name : usman
+ Phone number  : 0432-2354233
+ Unit Price    : 90000
+ Quantity      : 1
+ Total Price   : 90000
+ Payment       : 100000
+ Return        : 10000
+
+						Refrigerators
+ Customer Name : Athar
+ Phone number  : 0317-8756672
+ Unit Price    : 90000
+ Quantity      : 1
+ Total Price   : 90000
+ Payment       : 100000
+ Return        : 10000
+
+						Vacuum sealer
+ Customer Name : saif
+ Phone number  : 123
+ Unit Price    : 23000
+ Quantity      : 2
+ Total Price   : 46000
+ Payment       : 50000
+ Return        : 4000
+
+						Coffee machine
+ Customer Name : zaryab
+ Phone number  : 0313-8765454
+ Unit Price    : 5600
+ Quantity      : 1
+ Total Price   : 5600
+ Payment       : 6000
+ Return        : 400
+
+						Irons
+ Customer Name : Ali
+ Phone number  : 0312-8956354
+ Unit Price    : 5000
+ Quantity      : 1
+ Total Price   : 5000
+ Payment       : 5000
+ Return        : 0
+
+						Coffee machine
+ Customer Name : saif
+ Phone number  : 0312-23455457
+ Unit Price    : 7000
+ Quantity      : 1
+ Total Price   : 7000
+ Payment       : 7000
+ Return        : 0
+
+						Irons
+ Customer Name : saifullah
+ Phone number  : 0324656
+ Unit Price    : 10000
+ Quantity      : 1
+ Total Price   : 10000
+ Payment       : 20000
+ Return        : 10000
+
+						Vacuum sealer
+ Customer Name : usamn
+ Phone number  : 0321-345678
+ Unit Price    : 23000
+ Quantity      : 1
+ Total Price   : 23000
+ Payment       : 25000
+ Return        : 2000
+
+						Water heater
+ Customer Name : wsafew
+ Phone number  : 03135547972
+ Unit Price    : 18000
+ Quantity      : 1
+ Total Price   : 18000
+ Payment       : 18000
+ Return        : 0
+
+						Water heater
+ Customer Name : sasadfghj
+ Phone number  : 03213465784
+ Unit Price    : 18000
+ Quantity      : 2
+ Total Price   : 34000
+ Payment       : 34000
+ Return        : 0
+
+						Water heater
+						Irons
+ Customer Name : asif
+ Phone number  : 12345678997
+ Unit Price    : 5000
+ Quantity      : 1
+ Total Price   : 5000
+ Payment       : 5000
+ Return        : 0
+
+						Refrigerators
+ Customer Name : saif
+ Phone number  : 03135547972
+ Unit Price    : 80000
+ Quantity      : 1
+ Total Price   : 80000
+ Payment       : 100000
+ Return        : 20000
+
+						Refrigerators
+ Customer Name : said
+ Phone number  : 12345678987
+ Unit Price    : 80000
+ Quantity      : 1
+ Total Price   : 80000
+ Payment       : 100000
+ Return        : 20000
+
+						Refrigerators
+ Customer Name : SAIF
+ Phone number  : 12346578911
+ Unit Price    : 80000
+ Quantity      : 1
+ Total Price   : 80000
+ Payment       : 100000
+ Return        : 20000
+
